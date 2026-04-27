@@ -1,0 +1,479 @@
+{
+  "admin": {
+    "email": "admin@example.com",
+    "password": "Admin@123",
+    "displayName": "System Admin",
+    "role": "admin"
+  },
+  "categories": [
+    "Community Event Beneficiaries",
+    "Community Event Volunteers",
+    "Community Event Donations",
+    "Community Event Requests",
+    "Community Event Campaigns"
+  ],
+  "departments": [
+    "NGO Admin",
+    "Volunteer Coordinator",
+    "Donor Manager",
+    "Community Worker"
+  ],
+  "records": [
+    {
+      "title": "Community Event Donation Request",
+      "description": "Beneficiary Code: CEB-2026-0001 | Name: Aarav Sharma | Category: Community Operations | Owner Name: Aarav Sharma",
+      "status": "Active"
+    },
+    {
+      "title": "Community Event Community Complaint",
+      "description": "Beneficiary Code: CEB-2026-0002 | Name: Diya Patel | Category: Community Service | Owner Name: Diya Patel",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Community Event Awareness Campaign",
+      "description": "Beneficiary Code: CEB-2026-0003 | Name: Rohan Mehta | Category: Community Review | Owner Name: Rohan Mehta",
+      "status": "Approved"
+    },
+    {
+      "title": "Community Event Volunteer Drive",
+      "description": "Beneficiary Code: CEB-2026-0004 | Name: Ananya Rao | Category: Community Support | Owner Name: Ananya Rao",
+      "status": "In Progress"
+    },
+    {
+      "title": "Community Event Donation Request",
+      "description": "Beneficiary Code: CEB-2026-0005 | Name: Kabir Singh | Category: Community Operations | Owner Name: Kabir Singh",
+      "status": "Closed"
+    },
+    {
+      "title": "Community Event Community Complaint",
+      "description": "Beneficiary Code: CEB-2026-0006 | Name: Isha Nair | Category: Community Service | Owner Name: Isha Nair",
+      "status": "Escalated"
+    },
+    {
+      "title": "Community Event Awareness Campaign",
+      "description": "Beneficiary Code: CEB-2026-0007 | Name: Arjun Verma | Category: Community Review | Owner Name: Arjun Verma",
+      "status": "Active"
+    },
+    {
+      "title": "Community Event Volunteer Drive",
+      "description": "Beneficiary Code: CEB-2026-0008 | Name: Meera Iyer | Category: Community Support | Owner Name: Meera Iyer",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Community Event Donation Request",
+      "description": "Beneficiary Code: CEB-2026-0009 | Name: Vivaan Joshi | Category: Community Operations | Owner Name: Vivaan Joshi",
+      "status": "Approved"
+    },
+    {
+      "title": "Community Event Community Complaint",
+      "description": "Beneficiary Code: CEB-2026-0010 | Name: Sara Khan | Category: Community Service | Owner Name: Sara Khan",
+      "status": "In Progress"
+    }
+  ],
+  "transactions": [
+    {
+      "type": "Register Volunteer",
+      "amount": 100,
+      "note": "Register Volunteer for community event with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Record Donation",
+      "amount": 200,
+      "note": "Record Donation for community event with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Resolve Community Request",
+      "amount": 300,
+      "note": "Resolve Community Request for community event with clear steps, ownership, and audit-ready status updates."
+    }
+  ],
+  "domainEntities": [
+    {
+      "name": "CommunityEventBeneficiary",
+      "plural": "Community Event Beneficiaries",
+      "route": "/community-event-beneficiaries",
+      "seed": [
+        {
+          "beneficiaryCode": "CEB-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Community Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "needType": "Community Operations",
+          "location": "Pune",
+          "title": "Community Event Donation Request"
+        },
+        {
+          "beneficiaryCode": "CEB-2026-0002",
+          "name": "Diya Patel",
+          "category": "Community Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "needType": "Community Service",
+          "location": "Mumbai",
+          "title": "Community Event Community Complaint"
+        },
+        {
+          "beneficiaryCode": "CEB-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Community Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "needType": "Community Review",
+          "location": "Bengaluru",
+          "title": "Community Event Awareness Campaign"
+        },
+        {
+          "beneficiaryCode": "CEB-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Community Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "needType": "Community Support",
+          "location": "Hyderabad",
+          "title": "Community Event Volunteer Drive"
+        },
+        {
+          "beneficiaryCode": "CEB-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Community Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "needType": "Community Operations",
+          "location": "Ahmedabad",
+          "title": "Community Event Donation Request"
+        },
+        {
+          "beneficiaryCode": "CEB-2026-0006",
+          "name": "Isha Nair",
+          "category": "Community Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "needType": "Community Service",
+          "location": "Jaipur",
+          "title": "Community Event Community Complaint"
+        },
+        {
+          "beneficiaryCode": "CEB-2026-0007",
+          "name": "Arjun Verma",
+          "category": "Community Review",
+          "ownerName": "Arjun Verma",
+          "status": "Active",
+          "needType": "Community Review",
+          "location": "Chennai",
+          "title": "Community Event Awareness Campaign"
+        },
+        {
+          "beneficiaryCode": "CEB-2026-0008",
+          "name": "Meera Iyer",
+          "category": "Community Support",
+          "ownerName": "Meera Iyer",
+          "status": "Pending Review",
+          "needType": "Community Support",
+          "location": "Kochi",
+          "title": "Community Event Volunteer Drive"
+        },
+        {
+          "beneficiaryCode": "CEB-2026-0009",
+          "name": "Vivaan Joshi",
+          "category": "Community Operations",
+          "ownerName": "Vivaan Joshi",
+          "status": "Approved",
+          "needType": "Community Operations",
+          "location": "Indore",
+          "title": "Community Event Donation Request"
+        },
+        {
+          "beneficiaryCode": "CEB-2026-0010",
+          "name": "Sara Khan",
+          "category": "Community Service",
+          "ownerName": "Sara Khan",
+          "status": "In Progress",
+          "needType": "Community Service",
+          "location": "Lucknow",
+          "title": "Community Event Community Complaint"
+        }
+      ]
+    },
+    {
+      "name": "CommunityEventVolunteer",
+      "plural": "Community Event Volunteers",
+      "route": "/community-event-volunteers",
+      "seed": [
+        {
+          "volunteerCode": "CEV-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Community Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "skill": "Northstar Operations Community Event Volunteer 1",
+          "availability": "Active",
+          "title": "Community Event Donation Request"
+        },
+        {
+          "volunteerCode": "CEV-2026-0002",
+          "name": "Diya Patel",
+          "category": "Community Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "skill": "Greenfield Services Community Event Volunteer 2",
+          "availability": "Pending Review",
+          "title": "Community Event Community Complaint"
+        },
+        {
+          "volunteerCode": "CEV-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Community Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "skill": "BluePeak Solutions Community Event Volunteer 3",
+          "availability": "Approved",
+          "title": "Community Event Awareness Campaign"
+        },
+        {
+          "volunteerCode": "CEV-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Community Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "skill": "MetroCare Group Community Event Volunteer 4",
+          "availability": "In Progress",
+          "title": "Community Event Volunteer Drive"
+        },
+        {
+          "volunteerCode": "CEV-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Community Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "skill": "Sunrise Associates Community Event Volunteer 5",
+          "availability": "Closed",
+          "title": "Community Event Donation Request"
+        },
+        {
+          "volunteerCode": "CEV-2026-0006",
+          "name": "Isha Nair",
+          "category": "Community Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "skill": "Vertex Admin Office Community Event Volunteer 6",
+          "availability": "Escalated",
+          "title": "Community Event Community Complaint"
+        }
+      ]
+    },
+    {
+      "name": "CommunityEventDonation",
+      "plural": "Community Event Donations",
+      "route": "/community-event-donations",
+      "seed": [
+        {
+          "donationCode": "CED-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Community Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "donationNo": "CED-2026-0001",
+          "donorName": "Aarav Sharma",
+          "amount": 1250,
+          "title": "Community Event Donation Request"
+        },
+        {
+          "donationCode": "CED-2026-0002",
+          "name": "Diya Patel",
+          "category": "Community Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "donationNo": "CED-2026-0002",
+          "donorName": "Diya Patel",
+          "amount": 2500,
+          "title": "Community Event Community Complaint"
+        },
+        {
+          "donationCode": "CED-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Community Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "donationNo": "CED-2026-0003",
+          "donorName": "Rohan Mehta",
+          "amount": 3750,
+          "title": "Community Event Awareness Campaign"
+        },
+        {
+          "donationCode": "CED-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Community Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "donationNo": "CED-2026-0004",
+          "donorName": "Ananya Rao",
+          "amount": 5000,
+          "title": "Community Event Volunteer Drive"
+        },
+        {
+          "donationCode": "CED-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Community Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "donationNo": "CED-2026-0005",
+          "donorName": "Kabir Singh",
+          "amount": 6250,
+          "title": "Community Event Donation Request"
+        },
+        {
+          "donationCode": "CED-2026-0006",
+          "name": "Isha Nair",
+          "category": "Community Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "donationNo": "CED-2026-0006",
+          "donorName": "Isha Nair",
+          "amount": 7500,
+          "title": "Community Event Community Complaint"
+        }
+      ]
+    },
+    {
+      "name": "CommunityEventRequest",
+      "plural": "Community Event Requests",
+      "route": "/community-event-requests",
+      "seed": [
+        {
+          "requestCode": "CER-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Community Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "requestNo": "CER-2026-0001",
+          "requestType": "Community Operations",
+          "priority": "High",
+          "title": "Community Event Donation Request"
+        },
+        {
+          "requestCode": "CER-2026-0002",
+          "name": "Diya Patel",
+          "category": "Community Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "requestNo": "CER-2026-0002",
+          "requestType": "Community Service",
+          "priority": "Medium",
+          "title": "Community Event Community Complaint"
+        },
+        {
+          "requestCode": "CER-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Community Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "requestNo": "CER-2026-0003",
+          "requestType": "Community Review",
+          "priority": "Low",
+          "title": "Community Event Awareness Campaign"
+        },
+        {
+          "requestCode": "CER-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Community Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "requestNo": "CER-2026-0004",
+          "requestType": "Community Support",
+          "priority": "Critical",
+          "title": "Community Event Volunteer Drive"
+        },
+        {
+          "requestCode": "CER-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Community Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "requestNo": "CER-2026-0005",
+          "requestType": "Community Operations",
+          "priority": "High",
+          "title": "Community Event Donation Request"
+        },
+        {
+          "requestCode": "CER-2026-0006",
+          "name": "Isha Nair",
+          "category": "Community Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "requestNo": "CER-2026-0006",
+          "requestType": "Community Service",
+          "priority": "Medium",
+          "title": "Community Event Community Complaint"
+        }
+      ]
+    },
+    {
+      "name": "CommunityEventCampaign",
+      "plural": "Community Event Campaigns",
+      "route": "/community-event-campaigns",
+      "seed": [
+        {
+          "campaignCode": "CEC-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Community Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "targetAmount": 1250,
+          "impactCount": 14,
+          "title": "Community Event Donation Request"
+        },
+        {
+          "campaignCode": "CEC-2026-0002",
+          "name": "Diya Patel",
+          "category": "Community Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "targetAmount": 2500,
+          "impactCount": 21,
+          "title": "Community Event Community Complaint"
+        },
+        {
+          "campaignCode": "CEC-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Community Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "targetAmount": 3750,
+          "impactCount": 28,
+          "title": "Community Event Awareness Campaign"
+        },
+        {
+          "campaignCode": "CEC-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Community Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "targetAmount": 5000,
+          "impactCount": 35,
+          "title": "Community Event Volunteer Drive"
+        },
+        {
+          "campaignCode": "CEC-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Community Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "targetAmount": 6250,
+          "impactCount": 42,
+          "title": "Community Event Donation Request"
+        },
+        {
+          "campaignCode": "CEC-2026-0006",
+          "name": "Isha Nair",
+          "category": "Community Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "targetAmount": 7500,
+          "impactCount": 49,
+          "title": "Community Event Community Complaint"
+        }
+      ]
+    }
+  ]
+}
